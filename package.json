@@ -1,0 +1,15 @@
+
+{
+    "name": "mochi-bot",
+    "version": "1.0.0",
+    "description": "Okane University roleplay companion",
+    "private": true,
+    "type": "module",
+    "main": "index.js",
+    "scripts": {
+        "deploy": "wrangler deploy"
+    },
+    "devDependencies": {
+        "wrangler": "^4.0.0"
+    }
+}
