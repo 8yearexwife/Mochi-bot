@@ -1,0 +1,11 @@
+
+name = "mochi-bot"
+main = "index.js"
+compatibility_date = "2026-12-09"
+workers_dev = true
+keep_vars = true
+
+[vars]
+DISCORD_PUBLIC_KEY = "08a1b69ce02b51307420174e8d7985c6fbcdfa4a9609e470e77153e06ffc74f4"
+GUILD_ID = "1579570660232011897"
+APPLICATION_ID = "1580274801937744094"
